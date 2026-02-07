@@ -1,0 +1,887 @@
+{
+  "siteMetadata": {
+    "title": "Shlok Mehndiratta | EECS Researcher",
+    "description": "Portfolio of Shlok Mehndiratta - EECS undergraduate researcher working at the intersection of robotics, control theory, and machine learning for autonomous systems.",
+    "url": "https://shlok-mehndiratta.com",
+    "author": "Shlok Mehndiratta",
+    "keywords": [
+      "Robotics",
+      "Autonomous Systems",
+      "Control Theory",
+      "Machine Learning",
+      "Computer Vision",
+      "EECS",
+      "Research"
+    ]
+  },
+
+  "personalInfo": {
+    "name": "Shlok Mehndiratta",
+    "title": "EECS Undergraduate | Research Student",
+    "university": "Indian Institute of Science Education and Research Bhopal",
+    "universityShort": "IISER Bhopal",
+    "degree": "BS in Electrical Engineering and Computer Science",
+    "expectedGraduation": "May 2027",
+    "graduationYear": "2027",
+    "location": "Bhopal, India",
+    "tagline": "Working at the intersection of robotics, control theory, and machine learning for autonomous systems.",
+    
+    "bio": {
+      "paragraph1": "I am a third-year undergraduate student at IISER Bhopal pursuing a Bachelor of Science in Electrical Engineering and Computer Science. My academic trajectory has been shaped by a strong grounding in mathematics, control systems, and computer science, which gradually led me toward robotics and autonomous systems.",
+      
+      "paragraph2": "My current work centers on vision-based autonomous navigation in GPS-denied environments, where I integrate visual odometry, IMU sensor fusion via Extended Kalman Filters, and Model Predictive Control. A recurring theme in my work is confronting the gap between theoretical controller design and deployment realities, particularly issues arising from actuator saturation and unmodeled system constraints.",
+      
+      "paragraph3": "I plan to pursue a master's degree in a closely related field, with the goal of building a career in industry-focused R&D. I am especially interested in roles that demand a rigorous understanding of theory while requiring systems to function robustly under real-world uncertainties and constraints.",
+      
+      "paragraph4": "Beyond coursework and research, I enjoy building systems end-to-end—spanning software, hardware, and organizational structures. I have been actively involved in leading technical communities, organizing workshops, and contributing to student-driven engineering initiatives."
+    },
+
+    "quickStats": {
+      "degree": "BS in EECS",
+      "graduationYear": "2027",
+      "researchAreas": "3",
+      "projects": "6+"
+    },
+
+    "researchInterests": [
+      "Autonomous Robotics and Navigation",
+      "Control Systems and Model Predictive Control",
+      "Sensor Fusion and State Estimation"
+    ],
+
+    "contact": {
+      "email": "shlokm23@iiserb.ac.in",
+      "github": "https://github.com/shlok-mehndiratta",
+      "linkedin": "https://linkedin.com/in/shlok-mehndiratta",
+      "scholar": "",
+      "twitter": "https://x.com/ShlokMehndiratt"
+    },
+
+    "profileImage": "/images/profile.jpg",
+    "profileImageAlt": "Profile photo of Shlok Mehndiratta",
+    "resume": "/files/Shlok_Mehndiratta_Resume.pdf"
+  },
+
+  "research": {
+    "title": "Vision-Based Autonomous Navigation and Control for UAV–UGV Systems in GPS-Denied Environments",
+    "lab": "MuSic Lab",
+    "institution": "Indian Institute of Science Education and Research Bhopal",
+    "advisor": "Dr. Arijit Sen",
+    "duration": "September 2025 - Present",
+    "status": "Ongoing",
+
+    "heroImage": "/images/research/uav-ugv-navigation-pipeline.jpg",
+    "heroImageAlt": "System pipeline showing visual odometry, sensor fusion, and MPC-based control for autonomous navigation",
+
+    "problem": "Autonomous navigation in GPS-denied environments remains a critical challenge for real-world robotic systems due to unreliable state estimation and unmodeled hardware constraints. While many control strategies perform well in theory or simulation, their stability and robustness often degrade when deployed on physical platforms. This project addresses the gap between theoretical controller design and deployable autonomy by focusing on perception-driven state estimation and constraint-aware control.",
+
+    "yourRole": [
+      "Implemented and extended a modular autonomy stack based on a published research framework, integrating visual odometry, IMU-based sensor fusion, and model-based control",
+      "Designed and tuned an Extended Kalman Filter to fuse visual and inertial measurements for state estimation in GPS-denied settings",
+      "Diagnosed and resolved stability issues in Model Predictive Control caused by unmodeled actuator saturation, highlighting discrepancies between idealized models and physical hardware"
+    ],
+
+    "methodology": [
+      "Integrated vision-based odometry with IMU data using Extended Kalman Filtering for robust state estimation",
+      "Implemented event-triggered Model Predictive Control with actuator constraints for trajectory tracking",
+      "Benchmarked geometric controllers (Pure Pursuit, Stanley) against MPC-based approaches in simulation and hardware testbeds"
+    ],
+
+    "progressAndFindings": [
+      "Identified actuator saturation as a dominant source of instability in naive MPC formulations during aggressive maneuvers",
+      "Achieved stable trajectory tracking in simulation using constraint-aware MPC compared to geometric controllers",
+      "Currently extending the framework toward multi-agent UAV–UGV coordination and improving robustness under real-world disturbances"
+    ],
+
+    "technologies": [
+      "Python",
+      "C++",
+      "ROS2",
+      "Gazebo",
+      "Model Predictive Control",
+      "Extended Kalman Filter",
+      "OpenCV"
+    ],
+
+    "impact": "This work aims to develop autonomy stacks that remain reliable beyond controlled simulations and transfer effectively to real robotic platforms. The long-term impact lies in enabling robust deployment of autonomous systems for applications such as search-and-rescue, inspection, and coordinated multi-robot operations in environments where GPS is unavailable or unreliable.",
+
+    "resources": {
+      "documentation": "https://shlok-mehndiratta.github.io/ugv_uav_control_docs/",
+      "poster": "",
+      "presentation": "",
+      "code": "",
+      "draft": ""
+    }
+  },
+
+  "featuredProjects": [
+    {
+      "id": "graph-ml-pointcloud",
+      "title": "Graph-Based ML Pipeline for 3D Point Cloud Segmentation",
+      "tagline": "Robust urban scene understanding from noisy LiDAR data",
+      "category": ["ML/AI", "Systems"],
+      "featured": true,
+      "displayOrder": 1,
+
+      "thumbnail": "/images/projects/pointcloud-thumb.jpg",
+      "heroImage": "/images/projects/pointcloud-hero.jpg",
+
+      "overview": "A graph-based machine learning pipeline for segmenting large-scale urban 3D point clouds. The project focuses on robustness to sensor noise and computational trade-offs in real-world geospatial datasets.",
+
+      "problem": "Traditional point-wise learning methods often struggle with noisy LiDAR data and fail to capture spatial relationships inherent in urban environments. Graph representations offer expressiveness but introduce scalability and efficiency challenges.",
+
+      "solution": "I modeled point clouds as graphs with carefully chosen connectivity and feature locality, enabling structured learning while controlling computational cost. Preprocessing steps were designed to reduce noise before graph construction.",
+
+      "technicalImplementation": {
+        "architecture": "Preprocessing → graph construction → feature encoding → segmentation pipeline.",
+        "keyComponents": [
+          "RANSAC-based filtering for noise and outlier removal",
+          "Graph construction encoding spatial and topological relationships",
+          "Feature engineering balancing locality and global context"
+        ],
+        "challenges": [
+          "Trade-off between graph density and computational efficiency, addressed through connectivity tuning",
+          "Sensitivity to sensor noise, mitigated via preprocessing and robust feature selection"
+        ]
+      },
+
+      "results": {
+        "metrics": [
+          "Improved segmentation robustness on noisy urban LiDAR datasets",
+          "Reduced sensitivity to outliers compared to baseline approaches"
+        ],
+        "impact": "This work informs practical design choices for applying graph-based ML methods to real-world spatial data rather than curated benchmarks."
+      },
+
+      "technologies": [
+        "Python",
+        "PyTorch Geometric",
+        "NumPy",
+        "Scikit-learn",
+        "Open3D",
+        "RANSAC"
+      ],
+
+      "links": {
+        "demo": "",
+        "github": "",
+        "documentation": ""
+      },
+
+      "media": {
+        "screenshots": [
+          "/images/projects/pointcloud-screenshot-1.jpg",
+          "/images/projects/pointcloud-screenshot-2.jpg"
+        ],
+        "demoVideo": "",
+        "demoGif": ""
+      },
+
+      "duration": "December 2024 - January 2025",
+      "teamSize": "Solo project",
+      "context": "Student Research Internship at GeoAI4Cities Lab"
+    },
+    {
+      "id": "oil-spill-detection",
+      "title": "Oil Spill Detection Using Sentinel-1 SAR Imagery",
+      "tagline": "Automated marine pollution monitoring with deep learning",
+      "category": ["ML/AI", "Computer Vision"],
+      "featured": true,
+      "displayOrder": 2,
+
+      "thumbnail": "/images/projects/oil-spill-thumb.jpg",
+      "heroImage": "/images/projects/oil-spill-hero.jpg",
+
+      "overview": "A deep learning pipeline for detecting oil spills in marine environments using Sentinel-1 Synthetic Aperture Radar (SAR) satellite imagery. The system addresses the challenge of distinguishing oil spills from look-alikes such as algae blooms and natural ocean phenomena.",
+
+      "problem": "Manual analysis of SAR imagery for oil spill detection is time-consuming and prone to false positives due to similar backscatter patterns from biogenic films and meteorological effects. Automated systems are needed for rapid environmental response.",
+
+      "solution": "Developed a supervised learning pipeline using convolutional neural networks trained on labeled SAR imagery. Incorporated domain-specific preprocessing to enhance oil-water contrast and reduce false alarm rates.",
+
+      "technicalImplementation": {
+        "architecture": "SAR preprocessing → feature extraction → CNN-based classification → post-processing and visualization.",
+        "keyComponents": [
+          "Adaptive thresholding and speckle noise reduction for SAR imagery",
+          "Custom CNN architecture optimized for dual-polarization SAR data (VV/VH)",
+          "Geographical context integration to filter false positives"
+        ],
+        "challenges": [
+          "Class imbalance in datasets (oil spills are rare events), addressed via data augmentation and weighted loss functions",
+          "Distinguishing oil from biogenic look-alikes, mitigated through multi-channel feature fusion"
+        ]
+      },
+
+      "results": {
+        "metrics": [
+          "Achieved detection accuracy improvements over baseline thresholding methods",
+          "Reduced false alarm rate through contextual filtering"
+        ],
+        "impact": "This work demonstrates the potential for automated SAR-based monitoring systems to support rapid response in marine pollution incidents."
+      },
+
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "OpenCV",
+        "Sentinel-1 Toolbox",
+        "NumPy",
+        "Matplotlib"
+      ],
+
+      "links": {
+        "demo": "",
+        "github": "",
+        "documentation": ""
+      },
+
+      "media": {
+        "screenshots": [
+          "/images/projects/oil-spill-screenshot-1.jpg",
+          "/images/projects/oil-spill-screenshot-2.jpg"
+        ],
+        "demoVideo": "",
+        "demoGif": ""
+      },
+
+      "duration": "March 2024 - May 2024",
+      "teamSize": "Solo project",
+      "context": "Academic project"
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "cs50-web-fullstack",
+      "title": "CS50 Web Development Journey",
+      "tagline": "Five progressive projects spanning full-stack development",
+      "category": ["Web Dev", "Systems"],
+      "featured": false,
+      "isParentProject": true,
+
+      "thumbnail": "/images/projects/cs50-thumb.jpg",
+      "heroImage": "/images/projects/cs50-hero.jpg",
+
+      "overview": "A comprehensive journey through full-stack web development via Harvard's CS50 Web course. Five progressively complex projects spanning frontend design, backend architecture, database modeling, and asynchronous systems.",
+
+      "problem": "Learning web development often focuses on frameworks without building a deep understanding of state management, system boundaries, and failure modes that emerge as complexity scales.",
+
+      "solution": "CS50 Web structures learning around building complete systems from scratch, forcing confrontation with architectural decisions and their consequences at each stage of complexity.",
+
+      "subProjects": [
+        {
+          "name": "Search",
+          "description": "Google search interface clone built with pure HTML and CSS",
+          "technologies": ["HTML", "CSS"],
+          "learnings": "Interfaces encode assumptions—layout decisions constrain user behavior even without backend logic.",
+          "link": ""
+        },
+        {
+          "name": "Wiki",
+          "description": "Wikipedia-like encyclopedia with page creation, editing, and Markdown rendering",
+          "technologies": ["Django", "Markdown", "HTML/CSS"],
+          "learnings": "Once state exists, consistency becomes the developer's responsibility. Data modeling is not an implementation detail—it defines correctness.",
+          "link": ""
+        },
+        {
+          "name": "Commerce",
+          "description": "eBay-style auction platform with bidding, listings, and watchlists",
+          "technologies": ["Django", "PostgreSQL", "Bootstrap"],
+          "learnings": "Multiple users interacting with shared state expand the state space exponentially. Edge cases define whether a system is correct.",
+          "link": ""
+        },
+        {
+          "name": "Mail",
+          "description": "Single-page email client with inbox, sent, and archive functionality",
+          "technologies": ["JavaScript", "Django REST API", "Async/Await"],
+          "learnings": "Asynchronous thinking removes the safety net of page reloads. Bugs persist across UI states, requiring tracing across frontend–backend boundaries.",
+          "link": ""
+        },
+        {
+          "name": "Network",
+          "description": "Twitter-like social network with posts, follows, and pagination",
+          "technologies": ["Django", "JavaScript", "PostgreSQL", "REST APIs"],
+          "learnings": "Complexity no longer comes from features but from their interactions. Something can work without being correct.",
+          "link": ""
+        }
+      ],
+
+      "technicalImplementation": {
+        "architecture": "Each project builds on the previous, introducing new layers of complexity: static pages → persistent state → multi-user systems → asynchronous operations → integrated full-stack applications.",
+        "keyComponents": [
+          "Django backend with MVC architecture and ORM-based data modeling",
+          "JavaScript-driven asynchronous frontends with fetch API",
+          "PostgreSQL databases with relational schema design",
+          "User authentication and session management"
+        ],
+        "challenges": [
+          "Managing state consistency across frontend and backend in asynchronous environments",
+          "Debugging behavior that spans multiple system boundaries (UI → API → database)",
+          "Designing database schemas that remain coherent as feature complexity increases"
+        ]
+      },
+
+      "results": {
+        "metrics": [
+          "Completed all 5 projects from January 2024 to June 2025",
+          "Final project pending as of June 2025"
+        ],
+        "impact": "Developed discipline in reasoning about state, respecting invariants, and debugging behavior instead of code snippets. These lessons transferred directly to robotics and control systems work, where hidden assumptions are even more unforgiving."
+      },
+
+      "technologies": [
+        "Django",
+        "Python",
+        "JavaScript",
+        "PostgreSQL",
+        "HTML/CSS",
+        "Bootstrap",
+        "REST APIs",
+        "Git"
+      ],
+
+      "links": {
+        "demo": "",
+        "github": "",
+        "documentation": "",
+        "blogPost": "/writing/cs50-web-systems-journey"
+      },
+
+      "media": {
+        "screenshots": [
+          "/images/projects/cs50-search.jpg",
+          "/images/projects/cs50-wiki.jpg",
+          "/images/projects/cs50-commerce.jpg",
+          "/images/projects/cs50-mail.jpg",
+          "/images/projects/cs50-network.jpg"
+        ],
+        "demoVideo": "",
+        "demoGif": ""
+      },
+
+      "duration": "January 2024 - June 2025",
+      "teamSize": "Solo coursework",
+      "context": "Harvard CS50 Web Programming with Python and JavaScript",
+      "blogReference": "Detailed reflection available in Writing section"
+    }
+  ],
+
+  "experiences": [
+    {
+      "organization": "Computing and Networking Council, IISER Bhopal",
+      "role": "Student Advisor",
+      "duration": "October 2025 - Present",
+      "type": "Leadership & Technical Advisory",
+      "current": true,
+
+      "description": "Serving as a senior advisor to the institute's primary technical council, providing strategic and technical guidance to ensure continuity and quality of large-scale initiatives.",
+
+      "responsibilities": [
+        "Advising council leadership on technical direction and long-term planning",
+        "Reviewing and guiding execution of workshops, seminars, and student-led initiatives",
+        "Mentoring new secretaries to maintain organizational continuity and operational rigor"
+      ],
+
+      "impact": "Ensured stability and technical consistency across council initiatives during leadership transition phases.",
+
+      "technologies": [],
+      "logo": "/images/experiences/cnc-logo.png"
+    },
+    {
+      "organization": "Computing and Networking Council, IISER Bhopal",
+      "role": "Vice Secretary",
+      "duration": "August 2024 - September 2025",
+      "type": "Leadership & Operations",
+      "current": false,
+
+      "description": "Led the execution and coordination of institute-wide technical initiatives, focusing on building a sustainable computing and engineering culture.",
+
+      "responsibilities": [
+        "Directed a 90-member multidisciplinary team across technical, outreach, and logistics domains",
+        "Coordinated 10+ technical workshops and talks on robotics, machine learning, and embedded systems",
+        "Designed and managed outreach strategies to improve student engagement with technical resources",
+        "Streamlined internal workflows and communication pipelines for large-scale event execution"
+      ],
+
+      "impact": "Established structured workflows and expanded student participation in technical programs across the institute.",
+
+      "technologies": [],
+      "logo": "/images/experiences/cnc-logo.png"
+    },
+    {
+      "organization": "GDG On Campus, IISER Bhopal",
+      "role": "Web Development Lead",
+      "duration": "November 2024 - August 2025",
+      "type": "Technical Leadership",
+      "current": false,
+
+      "description": "Led development and maintenance of campus-wide web platforms while mentoring students in collaborative software development.",
+
+      "responsibilities": [
+        "Owned end-to-end development and deployment of internal web platforms",
+        "Mentored students in modern web technologies and Git/GitHub-based workflows",
+        "Introduced collaborative coding practices and version control standards"
+      ],
+
+      "impact": "Improved reliability and maintainability of student-run technical platforms and raised baseline web development practices.",
+
+      "technologies": ["React", "Next.js", "Git", "GitHub"],
+      "logo": "/images/experiences/gdg-logo.png"
+    },
+    {
+      "organization": "Aarohan – Annual Techno-Cultural Fest, IISER Bhopal",
+      "role": "Technical Head",
+      "duration": "November 2024 - March 2025",
+      "type": "Technical Operations & Event Engineering",
+      "current": false,
+
+      "description": "Led the technical execution of the institute's flagship techno-cultural festival, integrating engineering-driven events with large-scale logistics.",
+
+      "responsibilities": [
+        "Directed technical competitions including robotics and Arduino-based events",
+        "Oversaw development and management of digital platforms for fest operations",
+        "Coordinated sponsorship outreach and hosted guest lectures by domain experts",
+        "Managed cross-functional teams to ensure seamless technical execution"
+      ],
+
+      "impact": "Successfully executed large-scale technical events involving 1500+ participants with minimal operational overhead.",
+
+      "technologies": [],
+      "logo": "/images/experiences/aarohan-logo.png"
+    },
+    {
+      "organization": "GeoAI4Cities Lab",
+      "role": "Student Research Intern",
+      "duration": "December 2024 - January 2025",
+      "type": "Technical Internship (Part-time)",
+      "current": false,
+
+      "description": "Worked on graph-based machine learning pipelines for large-scale 3D urban point cloud segmentation.",
+
+      "responsibilities": [
+        "Designed and implemented graph-based ML pipelines for LiDAR point cloud segmentation",
+        "Applied RANSAC-based filtering and topological feature encoding to improve robustness against sensor noise",
+        "Evaluated trade-offs between model accuracy and computational efficiency"
+      ],
+
+      "impact": "Improved segmentation robustness on noisy real-world datasets and informed practical ML design choices.",
+
+      "technologies": ["Python", "PyTorch Geometric", "Open3D", "RANSAC"],
+      "logo": "/images/experiences/geoai-logo.png"
+    },
+    {
+      "organization": "Organizing Committee – Armageddon Techfest",
+      "role": "Core Organizing Member",
+      "duration": "February 2024 - July 2024",
+      "type": "Event Operations & Coordination",
+      "current": false,
+
+      "description": "Worked within the core organizing committee to manage logistics and guest coordination for a large-scale technical festival.",
+
+      "responsibilities": [
+        "Managed guest sessions including end-to-end coordination for invited speakers",
+        "Handled communication, scheduling, and on-site execution for keynote events"
+      ],
+
+      "impact": "Ensured smooth execution of high-visibility sessions involving external industry leaders.",
+
+      "technologies": [],
+      "logo": "/images/experiences/armageddon-logo.png"
+    }
+  ],
+
+  "skills": {
+    "categories": [
+      {
+        "name": "Programming Languages",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "Python",
+            "icon": "/icons/python.svg",
+            "proficiency": null
+          },
+          {
+            "name": "C++",
+            "icon": "/icons/cpp.svg",
+            "proficiency": null
+          },
+          {
+            "name": "MATLAB",
+            "icon": "/icons/matlab.svg",
+            "proficiency": null
+          },
+          {
+            "name": "JavaScript",
+            "icon": "/icons/javascript.svg",
+            "proficiency": null
+          }
+        ]
+      },
+      {
+        "name": "Robotics & Control",
+        "icon": "cpu",
+        "skills": [
+          {
+            "name": "ROS2",
+            "icon": "/icons/ros.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Model Predictive Control",
+            "icon": "/icons/mpc.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Extended Kalman Filter",
+            "icon": "/icons/ekf.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Gazebo",
+            "icon": "/icons/gazebo.svg",
+            "proficiency": null
+          }
+        ]
+      },
+      {
+        "name": "Machine Learning & AI",
+        "icon": "brain",
+        "skills": [
+          {
+            "name": "PyTorch",
+            "icon": "/icons/pytorch.svg",
+            "proficiency": null
+          },
+          {
+            "name": "TensorFlow",
+            "icon": "/icons/tensorflow.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Scikit-learn",
+            "icon": "/icons/sklearn.svg",
+            "proficiency": null
+          },
+          {
+            "name": "OpenCV",
+            "icon": "/icons/opencv.svg",
+            "proficiency": null
+          },
+          {
+            "name": "PyTorch Geometric",
+            "icon": "/icons/pyg.svg",
+            "proficiency": null
+          }
+        ]
+      },
+      {
+        "name": "Development Tools",
+        "icon": "wrench",
+        "skills": [
+          {
+            "name": "Git",
+            "icon": "/icons/git.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Linux",
+            "icon": "/icons/linux.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Docker",
+            "icon": "/icons/docker.svg",
+            "proficiency": null
+          },
+          {
+            "name": "VS Code",
+            "icon": "/icons/vscode.svg",
+            "proficiency": null
+          }
+        ]
+      },
+      {
+        "name": "Research & Academic",
+        "icon": "book",
+        "skills": [
+          {
+            "name": "LaTeX",
+            "icon": "/icons/latex.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Jupyter",
+            "icon": "/icons/jupyter.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Technical Writing",
+            "icon": "/icons/writing.svg",
+            "proficiency": null
+          },
+          {
+            "name": "Statistical Analysis",
+            "icon": "/icons/stats.svg",
+            "proficiency": null
+          }
+        ]
+      }
+    ]
+  },
+
+  "coursework": [
+  {
+    "title": "Linear Algebra",
+    "code": "MTH102",
+    "professor": "Dr. Rahul Garg",
+    "semester": "2023–2024 (Semester I)",
+    "grade": "",
+
+    "description": "Introduced vector spaces, linear transformations, and matrix representations foundational to modern control and estimation theory.",
+
+    "keyTopics": [
+      "Vector spaces and linear mappings",
+      "Eigenvalues and eigenvectors",
+      "Matrix decompositions"
+    ],
+
+    "relevance": "Core mathematical foundation for control systems, state estimation, and optimization."
+  },
+  {
+    "title": "Multivariable Calculus",
+    "code": "MTH201",
+    "professor": "Dr. Anandateertha G Mangasuli",
+    "semester": "2024–2025 (Semester I)",
+    "grade": "",
+
+    "description": "Covered calculus of functions of several variables with applications to physical and engineering systems.",
+
+    "keyTopics": [
+      "Partial derivatives and gradients",
+      "Multiple integrals",
+      "Vector calculus"
+    ],
+
+    "relevance": "Directly applicable to optimization-based control methods such as MPC."
+  },
+  {
+    "title": "Probability and Statistics",
+    "code": "MTH202",
+    "professor": "Dr. Atreyee Bhattacharya",
+    "semester": "2024–2025 (Semester II)",
+    "grade": "",
+
+    "description": "Introduced probabilistic modeling and statistical inference for uncertain systems.",
+
+    "keyTopics": [
+      "Random variables and distributions",
+      "Expectation and variance",
+      "Statistical inference"
+    ],
+
+    "relevance": "Mathematical basis for EKF-based sensor fusion and uncertainty-aware estimation."
+  },
+  {
+    "title": "Signals and Systems",
+    "code": "ECS204",
+    "professor": "Dr. Ankur Raina",
+    "semester": "2024–2025 (Semester II)",
+    "grade": "",
+
+    "description": "Studied continuous- and discrete-time signals and system representations with frequency-domain analysis.",
+
+    "keyTopics": [
+      "LTI systems",
+      "Fourier and Laplace transforms",
+      "Convolution and system response"
+    ],
+
+    "relevance": "Essential for understanding estimation pipelines and controller dynamics."
+  },
+  {
+    "title": "Data Structures and Algorithms",
+    "code": "ECS202",
+    "professor": "Dr. Pawan Kumar Aurora",
+    "semester": "2024–2025 (Semester II)",
+    "grade": "",
+
+    "description": "Introduced algorithmic techniques and data structures for efficient computation.",
+
+    "keyTopics": [
+      "Trees and graphs",
+      "Sorting and searching",
+      "Time and space complexity"
+    ],
+
+    "relevance": "Supports scalable implementation of perception, planning, and backend systems."
+  },
+  {
+    "title": "Machine Learning",
+    "code": "DSE317",
+    "professor": "Dr. Tanmay Basu & Dr. Sundaram Muthu",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Covered core supervised and unsupervised learning methods with practical applications.",
+
+    "keyTopics": [
+      "Regression and classification",
+      "Clustering algorithms",
+      "Bias–variance trade-offs"
+    ],
+
+    "relevance": "Provides data-driven tools that complement model-based autonomy and perception."
+  },
+  {
+    "title": "Control Systems",
+    "code": "ECS323",
+    "professor": "Dr. Arijit Sen",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Focused on classical feedback control with emphasis on stability, performance, and robustness.",
+
+    "keyTopics": [
+      "Feedback systems",
+      "Stability analysis",
+      "PID control"
+    ],
+
+    "relevance": "Directly informs controller benchmarking and comparison with MPC in robotic systems."
+  },
+  {
+    "title": "Theory of Computation",
+    "code": "ECS307",
+    "professor": "Dr. Arpit Sharma",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Introduced formal models of computation and limits of algorithmic solvability.",
+
+    "keyTopics": [
+      "Finite automata",
+      "Turing machines",
+      "Computability and decidability"
+    ],
+
+    "relevance": "Sharpens theoretical reasoning useful for system design and algorithmic correctness."
+  },
+  {
+    "title": "Electronic Devices",
+    "code": "ECS321",
+    "professor": "Dr. Mitradeep Bhattacharjee",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Introduced semiconductor devices and their behavior in electronic systems.",
+
+    "keyTopics": [
+      "Diodes and transistors",
+      "Device characteristics",
+      "Circuit-level implications"
+    ],
+
+    "relevance": "Supports hardware-aware system modeling and embedded system design."
+  },
+  {
+    "title": "Analog Circuits",
+    "code": "ECS325",
+    "professor": "Dr. Aditya Sankar Medury",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Studied analog circuit behavior and design using active and passive components.",
+
+    "keyTopics": [
+      "Transistor circuitry",
+      "Operational amplifiers",
+      "Analog signal conditioning"
+    ],
+
+    "relevance": "Supports hardware-aware modeling and real-world signal conditioning."
+  },
+  {
+    "title": "EECS Laboratory I",
+    "code": "ECS327",
+    "professor": "",
+    "semester": "2025–2026 (Semester I)",
+    "grade": "",
+
+    "description": "Hands-on laboratory course integrating concepts from electronics, control, and systems.",
+
+    "keyTopics": [
+      "Experimental setup and debugging",
+      "Measurement and instrumentation",
+      "System-level testing"
+    ],
+
+    "relevance": "Bridges theoretical coursework with real-world system behavior and constraints."
+  }
+],
+
+  "certifications": [
+    {
+      "title": "Quantum Computing",
+      "issuingOrganization": "Centre for Development of Advanced Computing (C-DAC)",
+      "collaboration": "Jointly conducted with IIT Roorkee, supported by MeitY",
+      "issueDate": "June 2025",
+      "credentialId": "CDACH/QML/275",
+      "credentialUrl": "",
+
+      "description": "Completed an intensive 4-week program covering theoretical foundations and practical aspects of quantum computing.",
+
+      "keyTopics": [
+        "Qubits and quantum states",
+        "Quantum gates and circuits",
+        "Entanglement and quantum teleportation",
+        "Hands-on experimentation with quantum simulators"
+      ],
+
+      "relevance": "Strengthened understanding of emerging computational paradigms and reinforced mathematical thinking beyond classical systems.",
+      
+      "certificateImage": "/images/certifications/quantum-computing-cdac.jpg"
+    }
+  ],
+
+  "writing": {
+    "blogPosts": [
+      {
+        "id": "cs50-web-systems-journey",
+        "title": "CS50 Web: Learning Full-Stack Development the Systems Way",
+        "slug": "cs50-web-systems-journey",
+        "publishDate": "June 2025",
+        "readTime": "8 min read",
+        "category": ["Reflection", "Systems", "Web Development"],
+        "featured": true,
+        
+        "excerpt": "CS50 Web was less about frameworks and more about learning how state, consistency, and system boundaries behave as complexity increases. This post reflects on how five progressively complex projects reshaped the way I reason about software systems.",
+
+        "thumbnail": "/images/blog/cs50-web-thumb.jpg",
+        
+        "content": "I began CS50's Web Programming with Python and JavaScript expecting a structured introduction to full-stack development. What I encountered instead was a gradual immersion into systems thinking—where state, abstraction boundaries, and failure modes mattered more than syntax.\n\nThe course unfolded slowly over time, from early 2024 through June 2025, which allowed concepts to settle through implementation rather than memorization.\n\nThe first project, Search, focused purely on HTML and CSS. While it appeared trivial, it introduced an important idea: interfaces encode assumptions. Even without backend logic, layout decisions constrain user behavior and expectations.\n\nThe Wiki project marked the entry of persistent state. Implementing page creation, editing, and Markdown rendering in Django made it clear that once state exists, consistency becomes the developer's responsibility. Data modeling stopped being an implementation detail and became central to correctness.\n\nCommerce expanded the system to multiple users interacting with shared state. Bids, listings, and watchlists were not independent features—each interaction expanded the system's state space. Edge cases were no longer optional; they defined whether the system was correct.\n\nMail was the first project that forced asynchronous thinking. Building a single-page email client using JavaScript and REST APIs removed the safety net of full page reloads. Bugs persisted across UI states, and debugging required tracing behavior across frontend–backend boundaries.\n\nThe Network project combined everything into a small-scale social platform. Authentication, relational data modeling, pagination, and asynchronous updates had to coexist coherently. At this stage, complexity no longer came from features but from their interactions.\n\nBy the end of the course (final project pending as of June 2025), the most important lesson was clear: CS50 Web was not teaching web development—it was teaching discipline. Discipline in reasoning about state, respecting invariants, debugging behavior instead of code snippets, and accepting that something can work without being correct.\n\nThese lessons transferred directly to my later work in robotics and control systems, where hidden assumptions and unmodeled state are even more unforgiving.",
+
+        "externalLink": "",
+        
+        "tags": ["CS50", "Web Systems", "Django", "JavaScript", "Learning"],
+        
+        "relatedProjects": ["cs50-web-fullstack"]
+      }
+    ],
+    
+    "bookReviews": {
+      "sectionName": "Book Reflections",
+      "sectionDescription": "Reflections on technical and systems thinking literature",
+      "hidden": true,
+      "reviews": []
+    },
+
+    "upcomingContent": {
+      "message": "More technical writing and reflections coming soon.",
+      "topics": [
+        "Deep dives into robotics research",
+        "Life at IISERB",
+        "other resources"
+      ]
+    }
+  }
+}

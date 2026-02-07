@@ -1,0 +1,19 @@
+# Development files
+*.md
+!README.md
+DEPLOYMENT_GUIDE.md
+PROGRESS.md
+
+# Prompts
+prompts/
+
+# Local env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

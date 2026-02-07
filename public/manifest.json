@@ -1,0 +1,21 @@
+{
+  "name": "Shlok Mehndiratta - Portfolio",
+  "short_name": "Shlok Portfolio",
+  "description": "EECS Researcher & Developer specializing in robotics and autonomous systems",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E27",
+  "theme_color": "#00D9FF",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
