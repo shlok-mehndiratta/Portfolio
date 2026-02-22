@@ -2,10 +2,6 @@
 
 Personal portfolio showcasing research, projects, and technical work in EECS, robotics, and autonomous systems.
 
-## 🚀 Live Site
-
-**Production:** [https://shlok-mehndiratta.com](https://shlok-mehndiratta.com)
-
 ## 🛠️ Tech Stack
 
 - **Framework:** Next.js 14 (App Router)
